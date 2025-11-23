@@ -1,0 +1,4 @@
+name = "Regedit"
+grammar = "regedit"
+path_suffixes = ["reg"]
+line_comments = ["; "]
